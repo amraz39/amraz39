@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Alex 👋
+# Hi, I'm Alex 👋 📡👋
 
 ### Data, sensors & software in the real world
 
